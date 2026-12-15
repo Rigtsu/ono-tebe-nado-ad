@@ -29,6 +29,12 @@
 .header__logo {
   display: block;
   width: 148px;
+  height: 105px;
+}
+
+.header__logo-image {
+  display: block;
+  height: 100%;
 }
 
 .header__address {
@@ -280,6 +286,18 @@
   display: block;
   width: 48px;
   height: 48px;
+}
+
+.footer__social-list-item:first-child {
+  order: 1;
+}
+
+.footer__social-list-item:nth-child(2) {
+  order: 0;
+}
+
+.footer__social-list-item:last-child {
+  order: 2;
 }
 
 .footer__social-icon {
